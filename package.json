@@ -27,7 +27,7 @@
         "three": "^0.187.0"
     },
     "devDependencies": {
-        "@serwist/turbopack": "^9.5.15",
+        "@serwist/turbopack": "^9.6.0",
         "babel-plugin-react-compiler": "1.0.0",
         "esbuild": "^0.28.2",
         "eslint": "^10",
